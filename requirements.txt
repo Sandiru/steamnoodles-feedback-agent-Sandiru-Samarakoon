@@ -1,0 +1,7 @@
+langchain
+pandas
+matplotlib
+seaborn
+python-dotenv
+jupyter
+langchain_google_genai
